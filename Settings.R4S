@@ -1,5 +1,5 @@
-﻿SDK_ROOT=../../SDK
-CONTRACT_ROOT=../../Contract
+﻿SDK_ROOT=../../Core/SDK
+CONTRACT_ROOT=../../Core/Contract
 DEVKIT_ROOT=../../../DevKit
 ARTIFACTS_ROOT=../../../Artifacts/Modules/Serial
 ZIG_ROOT=Toolchains/Zig
